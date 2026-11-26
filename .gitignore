@@ -2,3 +2,4 @@
 /Cargo.lock
 /inputs
 .vscode/
+.DS_Store
